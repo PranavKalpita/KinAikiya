@@ -58,7 +58,7 @@ samples/statements          synthetic statements for 5 issuers + labels.csv (acc
 - A reviewer's or debugger's output is a candidate, not a verdict. Check it against the code.
 
 ## The AI team (subagents in `.claude/agents/`)
-backend-dev · code-reviewer
+backend-dev · code-reviewer · tester · debugger
 Use them by name ("use the code-reviewer agent on this diff"). Skills in `.claude/skills/` hold the how-to. More team members arrive in later weeks.
 
 ## Session hygiene
